@@ -1,0 +1,19 @@
+{
+  "name": "piczii",
+  "version": "1.0.0",
+  "description": "Devilz Mega Converter - Free PDF & Image Tools",
+  "private": true,
+  "scripts": {
+    "test": "echo \"No tests specified\""
+  },
+  "keywords": [
+    "pdf",
+    "image",
+    "converter"
+  ],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@vercel/speed-insights": "^2.0.0"
+  }
+}
